@@ -293,7 +293,9 @@ section {
 .services,
 .classes,
 .projects,
-.contact {
+.contact,
+.blog-index,
+.blog-preview {
   width: min(var(--max), 100%);
   margin: 0 auto;
 }
@@ -341,7 +343,8 @@ h2 {
 }
 
 .service-grid,
-.project-grid {
+.project-grid,
+.blog-index {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
@@ -349,6 +352,7 @@ h2 {
 
 .service-card,
 .project-card,
+.blog-card,
 .lead-form,
 .cta-card {
   border: 1px solid var(--line);
@@ -357,7 +361,8 @@ h2 {
 }
 
 .service-card,
-.project-card {
+.project-card,
+.blog-card {
   padding: 26px;
 }
 
@@ -374,6 +379,7 @@ h2 {
 
 .service-card h3,
 .project-card h3,
+.blog-card h2,
 .lead-form h3,
 .cta-card h3 {
   margin: 18px 0 10px;
@@ -383,6 +389,7 @@ h2 {
 
 .service-card p,
 .project-card p,
+.blog-card p,
 .contact-copy p,
 .classes-copy p {
   color: var(--muted);
@@ -398,6 +405,36 @@ h2 {
 
 .service-card a:hover {
   text-decoration: underline;
+}
+
+.featured-post {
+  grid-column: span 2;
+}
+
+.post-meta {
+  margin: 0 0 10px;
+  color: var(--green);
+  font-size: 0.82rem;
+  font-weight: 950;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.blog-card h2 a,
+.text-link {
+  color: var(--green);
+  text-decoration: none;
+}
+
+.blog-card h2 a:hover,
+.text-link:hover {
+  text-decoration: underline;
+}
+
+.text-link {
+  display: inline-flex;
+  margin-top: 8px;
+  font-weight: 900;
 }
 
 .classes,
@@ -639,6 +676,45 @@ textarea {
   margin-top: 10px;
 }
 
+.post {
+  width: min(840px, calc(100% - 36px));
+  margin: 0 auto;
+  padding: 150px 0 92px;
+}
+
+.post h1 {
+  max-width: 840px;
+  color: var(--ink);
+  font-size: clamp(2.45rem, 6vw, 4.8rem);
+}
+
+.post h2 {
+  margin-top: 42px;
+  font-size: clamp(1.55rem, 3vw, 2.15rem);
+}
+
+.post p {
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
+.post-lede {
+  margin-top: 24px;
+  font-size: clamp(1.12rem, 2vw, 1.35rem);
+}
+
+.post-cta {
+  margin-top: 48px;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+}
+
+.post-cta h2 {
+  margin-top: 0;
+}
+
 @media (max-width: 900px) {
   .site-header {
     padding: 14px 18px;
@@ -678,12 +754,17 @@ textarea {
   .intro-grid,
   .service-grid,
   .project-grid,
+  .blog-index,
   .classes,
   .contact,
   .page-grid,
   .service-detail,
   .class-meta {
     grid-template-columns: 1fr;
+  }
+
+  .featured-post {
+    grid-column: span 1;
   }
 
   .classes,
