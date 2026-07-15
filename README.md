@@ -10,6 +10,7 @@ Static website draft for IXB Group, built for GitHub Pages or any basic static h
 - `ai-education.html`, `automation-agents.html`, `organic-marketing.html`, `project-management.html`, `government-contracts.html`, `engineering-services.html` - service detail pages
 - `styles.css` - responsive styling
 - `script.js` - mobile navigation and header behavior
+- `sitemap.xml` and `robots.txt` - search engine discovery files
 - `assets/ixb-logo.svg` - IXB logo mark recreated from the provided image
 - `assets/ixb-hero.png` - generated hero image
 
