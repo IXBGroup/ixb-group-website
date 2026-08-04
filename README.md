@@ -7,7 +7,7 @@ Static website draft for IXB Group, built for GitHub Pages or any basic static h
 - `index.html` - page content and structure
 - `about.html`, `services.html`, `projects.html`, `contact.html` - dedicated website pages
 - `blog.html` and `blog/` - blog index and posts
-- `ai-education.html`, `automation-agents.html`, `organic-marketing.html`, `project-management.html`, `government-contracts.html`, `engineering-services.html` - service detail pages
+- `ai-education.html`, `automation-agents.html`, `organic-marketing.html`, `project-management.html`, `engineering-services.html` - service detail pages
 - `styles.css` - responsive styling
 - `script.js` - mobile navigation and header behavior
 - `sitemap.xml` and `robots.txt` - search engine discovery files
